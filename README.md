@@ -12,7 +12,7 @@
 
 <br/>
 
-<!-- Language Switcher Buttons -->
+<!-- Language Switcher Buttons (Default: English | Toggle: Arabic) -->
 <p align="center">
   <a href="#-english-documentation">
     <img src="https://img.shields.io/badge/🌐_Language-English_(Default)-0F172A?style=for-the-badge" alt="English" />
@@ -37,13 +37,23 @@
   <b>A smart university selection and student guidance mobile application engineered with Flutter, Cubit (BLoC), and Dio—featuring the "Fahim" AI Advisor, personalized interest onboarding, trending university feeds, college & alumni explorers, and full OTP-secured authentication.</b>
 </p>
 
-[Key Features](#-key-features) • [System Architecture](#-system-architecture) • [Project Structure](#-project-structure) • [Quick Start](#-installation--quick-start)
+[Key Features](#-key-features) • [System Architecture](#-system-architecture) • [Project Architecture](#-project-architecture) • [Quick Start](#-installation--quick-start)
 
 </div>
 
 ---
 
 <div id="-english-documentation">
+
+## 🎬 Live Interface Preview
+
+<div align="center">
+  <img src="https://placehold.co/1000x480/0F172A/38BDF8.png?text=UNI+GUIDE+(GAM3TY)+%7C+Smart+University+Discovery+%26+Fahim+AI+Advisor" alt="UNI Guide Preview" width="92%" />
+  <br/>
+  <sub><i>Cross-platform student guidance hub featuring Fahim AI Advisor, Trending Universities, Multi-Tab College & Alumni Explorer, and Custom OTP Authentication.</i></sub>
+</div>
+
+---
 
 ## 🚀 Key Features
 
@@ -61,7 +71,7 @@
 
 ## 🏗️ System Architecture
 
-UNI Guide follows a **Feature-First Layered Architecture** combined with **BLoC/Cubit**, **Repository Pattern**, and **Service Locator Dependency Injection (`service_locator.dart`)** for clean separation of concerns and testability:
+UNI Guide follows a **Feature-First Layered Architecture** combined with **BLoC/Cubit**, **Repository Pattern**, and **Service Locator Dependency Injection (`service_locator.dart`)** for clean separation of concerns, scalability, and testability:
 
 ```mermaid
 flowchart TB
